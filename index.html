@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alam Enmanuel | Portfolio</title>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Anime.js for animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Fondo animado -->
+  <video autoplay muted loop id="bgVideo">
+    <source src="animated12.mp4" type="video/mp4">
+  </video>
+
+  <!-- Navbar sticky glass -->
+  <nav class="navbar">
+    <h1>Alam Enmanuel DEV</h1>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section con Typewriter -->
+  <section class="hero">
+    <h2>Hi, I'm <span class="gradient-text">Alam Enmanuel</span></h2>
+    <p><span class="typewriter"></span></p>
+  </section>
+
+  <!-- About me -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>20 years old | Intermediate-advanced Developer in JavaScript, HTML, CSS, TypeScript & Bootstrap | Junior programmer ✨</p>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" /><span>HTML</span></div>
+      <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" /><span>CSS</span></div>
+      <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS" /><span>JavaScript</span></div>
+      <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TS" /><span>TypeScript</span></div>
+      <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" /><span>Bootstrap</span></div>
+      <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" /><span>React</span></div>
+      <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" /><span>Next.js</span></div>
+      <div class="skill-card"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" /><span>GitHub</span></div>
+    </div>
+  </section>
+
+  <!-- Herramientas Utilizadas 🤷‍♂️ -->
+  <section id="tools" class="section bg-black bg-opacity-60">
+    <h2 class="text-3xl font-bold mb-8 text-center text-purple-300">Herramientas Utilizadas</h2>
+    <div class="tools-grid">
+      <div class="tool-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" />
+        <h4>HTML</h4>
+      </div>
+      <div class="tool-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" />
+        <h4>CSS</h4>
+      </div>
+      <div class="tool-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+        <h4>JavaScript</h4>
+      </div>
+      <div class="tool-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+        <h4>React.js</h4>
+      </div>
+      <div class="tool-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" />
+        <h4>Next.js</h4>
+      </div>
+      <div class="tool-card">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" alt="GitHub" />
+        <h4>GitHub</h4>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <!-- Proyecto ejemplo tengo que crear unos mejores asi que este es de mientras -->
+      <div class="project-card">
+        <img src="proyecto1.png" alt="Project Preview">
+        <h3>Venta De Servicios Web</h3>
+        <div class="project-links">
+          <a href="#" target="_blank">View /</a>
+          <a href="https://github.com" target="_blank">Code</a>
+        </div>
+      </div>
+      <!--Futuros proyectos -->
+    </div>
+  </section>
+
+  <!-- contactos :b -->
+
+<section id="contact" class="section">
+  <h2>Contact</h2>
+  <div class="contact-links">
+    <a href="mailto:itsazusgamer@gmail.com" class="contact-btn gmail" target="_blank">
+      <img src="https://cdn-icons-png.flaticon.com/512/281/281769.png" alt="Gmail" class="contact-icon" />
+    </a>
+    <a href="https://instagram.com/heyy._enmx" target="_blank" class="contact-btn instagram">
+      <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" class="contact-icon" />
+    </a>
+    <a href="https://github.com" target="_blank" class="contact-btn github">
+      <img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" class="contact-icon" />
+    </a>
+    <a href="https://linkedin.com/in/tuUsuario" target="_blank" class="contact-btn linkedin">
+      <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" class="contact-icon" />
+    </a>
+  </div>
+</section>
+
+
+
+  <!-- Footer porque aja ni modo todo bien marcado para mis futuras modificaciones -->
+  <footer>
+    <p>© 2025 Alam Enmanuel</p>
+  </footer>
+
+</body>
+</html>
